@@ -24,42 +24,42 @@
 ### Bazaar Row: multi-vendor e-commerce and order management
 An online marketplace where one order can span several stores, and each store ships its part separately. Checkout runs in a single transaction, so stock never goes below zero. Includes customer, store owner and admin roles.
 
-`Java 17` `Spring Boot` `Spring Security` `JWT` `MongoDB` `React` `JUnit`
+`Java 17` `Spring Boot` `Spring Security` `JWT` `MongoDB` `React` `JUnit`<br>
 **[Live demo](https://bazaar-row.ecomhub.workers.dev/)** | **[Code](https://github.com/VALLISRIMANI/Bazaar-Row-E-Commerce-Order-Management-System)**
 
 ### Krikbuzz Live: real-time cricket match centre
 Ball-by-ball match simulation over WebSockets, with predictions, a leaderboard, moderated fan chat and Gemini-powered commentary.
 
-`React` `Node.js` `Express` `PostgreSQL` `Socket.IO` `Gemini API`
+`React` `Node.js` `Express` `PostgreSQL` `Socket.IO` `Gemini API`<br>
 **[Live demo](https://krikbuzz-live-hub.vercel.app/)** | **[Code](https://github.com/VALLISRIMANI/krikbuzz-live)**
 
 ### Acne severity detection with deep learning
 A VGG-based model that classifies acne severity at multiple levels from an uploaded image.
 
-`Python` `FastAPI` `React` `Express.js` `MongoDB`
+`Python` `FastAPI` `React` `Express.js` `MongoDB`<br>
 **[Live demo](https://acnepilot.onrender.com)** | **[ML code](https://github.com/VALLISRIMANI/Acne-Detection-ML)** | **[Backend code](https://github.com/VALLISRIMANI/AcneDetectionBackendREST)**
 
 ### VelaAI: GenAI chat platform
 A conversational assistant with memory and prompt engineering for context-aware replies.
 
-`Python` `React` `Node.js` `LLM API`
+`Python` `React` `Node.js` `LLM API`<br>
 **[Live demo](https://velaai.vercel.app)** | **[Code](https://github.com/VALLISRIMANI/VelaAI)**
 
 ### CurioMind: course registration platform
 A website for browsing and registering for online courses.
 
-`HTML` `CSS` `JavaScript`
+`HTML` `CSS` `JavaScript`<br>
 **[Live demo](https://vallisrimani.github.io/HunarIntern/Task-2/)** | **[Code](https://github.com/VALLISRIMANI/HunarIntern/tree/main/Task-2)**
 
 ## Experience
 
-**QA Intern, iMentor Tutoring System, NIT Andhra Pradesh** (May 2026 – present)
+**QA Intern, iMentor Tutoring System, NIT Andhra Pradesh** (May 2026 – present)<br>
 Writing automated tests with Playwright and manually testing an LLM-based tutoring application.
 
-**Java Full Stack Intern, ExcelR (APSCHE)** (May – Jun 2026)
+**Java Full Stack Intern, ExcelR (APSCHE)** (May – Jun 2026)<br>
 Worked on Spring Boot, REST APIs and database integration.
 
-**Java Full Stack Developer Intern, AICTE via Eduskills** (Jul – Sep 2024)
+**Java Full Stack Developer Intern, AICTE via Eduskills** (Jul – Sep 2024)<br>
 Built REST APIs with Spring Boot, a React frontend and MySQL/MongoDB storage, tested with JUnit and Postman.
 
 ## Certifications
