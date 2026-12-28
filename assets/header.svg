@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" role="img" aria-label="Vallisrimani Gudapati, Java Full Stack Developer, MERN, Problem Solver" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<path d="M20 150H820" stroke="#6366f1"/>
+<path d="M170 150C210 150 210 118 250 118H450C490 118 490 150 530 150" stroke="#0d9488"/>
+<path d="M430 150C470 150 470 176 510 176H650C690 176 690 150 730 150" stroke="#e5604d"/>
+</g>
+<g stroke-width="4" fill="#fff">
+<g stroke="#6366f1"><circle cx="60" cy="150" r="7"/><circle cx="170" cy="150" r="7"/><circle cx="530" cy="150" r="7"/><circle cx="730" cy="150" r="7"/></g>
+<g stroke="#0d9488"><circle cx="290" cy="118" r="7"/><circle cx="400" cy="118" r="7"/></g>
+<g stroke="#e5604d"><circle cx="550" cy="176" r="7"/><circle cx="620" cy="176" r="7"/></g>
+</g>
+<circle cx="820" cy="150" r="8" fill="#6366f1"/>
+<text x="20" y="54" font-size="40" font-weight="700" fill="#6366f1">Vallisrimani Gudapati</text>
+<text x="20" y="88" font-size="19" fill="#7d8590">Java Full Stack Developer | MERN | Problem Solver</text>
+</svg>

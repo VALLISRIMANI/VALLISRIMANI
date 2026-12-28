@@ -1,187 +1,77 @@
-<div align="center">
+<img src="assets/header.svg" width="100%" alt="Vallisrimani Gudapati | Java Full Stack Developer | MERN | Problem Solver" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03161a,50:0f6b8c,100:3fc1d9&height=200&section=header&text=Vallisrimani%20Gudapati&fontSize=40&fontColor=eafcfd&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Problem%20Solver&descSize=16&descAlignY=58&descColor=cdf3f7" />
+[LinkedIn](https://www.linkedin.com/in/vallisrimani-gudapati-ba7a872a7/) | [Email](mailto:manigudapati61@gmail.com) | [Portfolio](https://vallisrimani-portfolio.vercel.app/) | [LeetCode](https://leetcode.com/u/vallisrimani/) | [GeeksforGeeks](https://geeksforgeeks.org/user/manigudaidsw/) | [Codolio](https://codolio.com/profile/vallisrimani)
 
-<br/>
+## About me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vallisrimani-gudapati-ba7a872a7/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manigudapati61@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-AF5499?style=for-the-badge&logo=vercel&logoColor=white)](https://vallisrimani-portfolio.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vallisrimani/)
-[![GeeksForGeeks](https://img.shields.io/badge/GeeksForGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/user/manigudaidsw/)
-[![Codolio](https://img.shields.io/badge/Codolio-4B0082?style=for-the-badge&logo=codeforces&logoColor=white)](https://codolio.com/profile/vallisrimani)
+- B.Tech Computer Science student (2023–2027) at Sri Vasavi Engineering College with a **9.23 CGPA**, looking for a **Software Engineer internship**.
+- I build full-stack applications with **Java and Spring Boot** or the **MERN stack**, and add AI features using LLM APIs.
+- Currently a **QA intern at NIT Andhra Pradesh**, testing an LLM-based tutoring system with Playwright.
 
-</div>
+## Tech stack
 
----
+| Area | Tools |
+|---|---|
+| Languages | Java, Python, JavaScript |
+| Frontend | HTML, CSS, React, Tailwind CSS, Vite |
+| Backend | Spring Boot, Node.js, Express.js, FastAPI |
+| AI / ML and data | NumPy, Pandas, SciPy, Matplotlib, scikit-learn |
+| Databases | MongoDB, MySQL, PostgreSQL |
+| Tools | Git, GitHub, Render, Vercel, Neon, MongoDB Atlas, MongoDB Compass, VS Code, Postman |
 
-## 👩‍💻 About Me
+## Projects
 
-```yaml
-Name     : Vallisrimani Gudapati
-Degree   : B.Tech – Computer Science Engineering (2023–2027)
-College  : Sri Vasavi Engineering College, Andhra Pradesh
-CGPA     : 9.23 / 10
-Status   : Actively seeking Software Engineer Internship
-```
+### Bazaar Row: multi-vendor e-commerce and order management
+An online marketplace where one order can span several stores, and each store ships its part separately. Checkout runs in a single transaction, so stock never goes below zero. Includes customer, store owner and admin roles.
 
-- 🚀 Building with **Full Stack Web Dev**, **LLMs**, and **Agentic AI**
-- 🏆 **SAP Certified Back-End Developer (ABAP Cloud)** · **ServiceNow CSA** · **MongoDB Certified** · **Salesforce Agentforce Specialist**
-- 🎯 Actively solving DSA problems on **LeetCode** & **GeeksForGeeks**
-- 💡 Shipped **8+ production-grade projects** including AI-powered apps
-- 🧠 Strong foundations in **Data Structures, Algorithms, OOP & Problem Solving**
+`Java 17` `Spring Boot` `Spring Security` `JWT` `MongoDB` `React` `JUnit`
+**[Live demo](https://bazaar-row.ecomhub.workers.dev/)** | **[Code](https://github.com/VALLISRIMANI/Bazaar-Row-E-Commerce-Order-Management-System)**
 
----
+### Krikbuzz Live: real-time cricket match centre
+Ball-by-ball match simulation over WebSockets, with predictions, a leaderboard, moderated fan chat and Gemini-powered commentary.
 
-## 🛠️ Tech Stack
+`React` `Node.js` `Express` `PostgreSQL` `Socket.IO` `Gemini API`
+**[Live demo](https://krikbuzz-live-hub.vercel.app/)** | **[Code](https://github.com/VALLISRIMANI/krikbuzz-live)**
 
-<table align="center">
-<tr>
-<td valign="top" width="50%">
+### Acne severity detection with deep learning
+A VGG-based model that classifies acne severity at multiple levels from an uploaded image.
 
-**🎨 Frontend**
-<p>
-<img src="https://img.shields.io/badge/HTML5-03161a?style=for-the-badge&logo=html5&logoColor=e34f26" />
-<img src="https://img.shields.io/badge/CSS3-03161a?style=for-the-badge&logo=css3&logoColor=1572b6" />
-<img src="https://img.shields.io/badge/JavaScript-03161a?style=for-the-badge&logo=javascript&logoColor=f7df1e" />
-<img src="https://img.shields.io/badge/React-03161a?style=for-the-badge&logo=react&logoColor=61dafb" />
-<img src="https://img.shields.io/badge/TailwindCSS-03161a?style=for-the-badge&logo=tailwindcss&logoColor=38b2ac" />
-<img src="https://img.shields.io/badge/Vite-03161a?style=for-the-badge&logo=vite&logoColor=3fc1d9" />
-<img src="https://img.shields.io/badge/Streamlit-03161a?style=for-the-badge&logo=streamlit&logoColor=ff4b4b" />
-</p>
+`Python` `FastAPI` `React` `Express.js` `MongoDB`
+**[Live demo](https://acnepilot.onrender.com)** | **[ML code](https://github.com/VALLISRIMANI/Acne-Detection-ML)** | **[Backend code](https://github.com/VALLISRIMANI/AcneDetectionBackendREST)**
 
-</td>
-<td valign="top" width="50%">
+### VelaAI: GenAI chat platform
+A conversational assistant with memory and prompt engineering for context-aware replies.
 
-**⚙️ Backend**
-<p>
-<img src="https://img.shields.io/badge/Node.js-03161a?style=for-the-badge&logo=node.js&logoColor=6da55f" />
-<img src="https://img.shields.io/badge/Express-03161a?style=for-the-badge&logo=express&logoColor=cdf3f7" />
-<img src="https://img.shields.io/badge/FastAPI-03161a?style=for-the-badge&logo=fastapi&logoColor=05998b" />
-<img src="https://img.shields.io/badge/Flask-03161a?style=for-the-badge&logo=flask&logoColor=cdf3f7" />
-<img src="https://img.shields.io/badge/Spring%20Boot-03161a?style=for-the-badge&logo=springboot&logoColor=6db33f" />
-</p>
+`Python` `React` `Node.js` `LLM API`
+**[Live demo](https://velaai.vercel.app)** | **[Code](https://github.com/VALLISRIMANI/VelaAI)**
 
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
+### CurioMind: course registration platform
+A website for browsing and registering for online courses.
 
-**🧠 AI / ML & Data**
-<p>
-<img src="https://img.shields.io/badge/Python-03161a?style=for-the-badge&logo=python&logoColor=ffd43b" />
-<img src="https://img.shields.io/badge/NumPy-03161a?style=for-the-badge&logo=numpy&logoColor=3fc1d9" />
-<img src="https://img.shields.io/badge/Pandas-03161a?style=for-the-badge&logo=pandas&logoColor=cdf3f7" />
-<img src="https://img.shields.io/badge/SciPy-03161a?style=for-the-badge&logo=scipy&logoColor=8caae6" />
-<img src="https://img.shields.io/badge/Matplotlib-03161a?style=for-the-badge&logo=plotly&logoColor=cdf3f7" />
-<img src="https://img.shields.io/badge/scikit--learn-03161a?style=for-the-badge&logo=scikitlearn&logoColor=f7931e" />
-</p>
+`HTML` `CSS` `JavaScript`
+**[Live demo](https://vallisrimani.github.io/HunarIntern/Task-2/)** | **[Code](https://github.com/VALLISRIMANI/HunarIntern/tree/main/Task-2)**
 
-</td>
-<td valign="top" width="50%">
+## Experience
 
-**🗄️ Databases**
-<p>
-<img src="https://img.shields.io/badge/MongoDB-03161a?style=for-the-badge&logo=mongodb&logoColor=4ea94b" />
-<img src="https://img.shields.io/badge/MySQL-03161a?style=for-the-badge&logo=mysql&logoColor=4479a1" />
-<img src="https://img.shields.io/badge/Oracle%20SQL-03161a?style=for-the-badge&logo=oracle&logoColor=f80000" />
-</p>
+**QA Intern, iMentor Tutoring System, NIT Andhra Pradesh** (May 2026 – present)
+Writing automated tests with Playwright and manually testing an LLM-based tutoring application.
 
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
+**Java Full Stack Intern, ExcelR (APSCHE)** (May – Jun 2026)
+Worked on Spring Boot, REST APIs and database integration.
 
-**💬 Languages**
-<p>
-<img src="https://img.shields.io/badge/Java-03161a?style=for-the-badge&logo=openjdk&logoColor=ed8b00" />
-<img src="https://img.shields.io/badge/Python-03161a?style=for-the-badge&logo=python&logoColor=ffd43b" />
-<img src="https://img.shields.io/badge/JavaScript-03161a?style=for-the-badge&logo=javascript&logoColor=f7df1e" />
-<img src="https://img.shields.io/badge/C-03161a?style=for-the-badge&logo=c&logoColor=cdf3f7" />
-</p>
+**Java Full Stack Developer Intern, AICTE via Eduskills** (Jul – Sep 2024)
+Built REST APIs with Spring Boot, a React frontend and MySQL/MongoDB storage, tested with JUnit and Postman.
 
-</td>
-<td valign="top" width="50%">
+## Certifications
 
-**🧰 Tools & Productivity**
-<p>
-<img src="https://img.shields.io/badge/Git-03161a?style=for-the-badge&logo=git&logoColor=f05032" />
-<img src="https://img.shields.io/badge/Docker-03161a?style=for-the-badge&logo=docker&logoColor=0db7ed" />
-<img src="https://img.shields.io/badge/Vercel-03161a?style=for-the-badge&logo=vercel&logoColor=cdf3f7" />
-<img src="https://img.shields.io/badge/Postman-03161a?style=for-the-badge&logo=postman&logoColor=ff6c37" />
-<img src="https://img.shields.io/badge/VS%20Code-03161a?style=for-the-badge&logo=visualstudiocode&logoColor=007acc" />
-<img src="https://img.shields.io/badge/Claude-03161a?style=for-the-badge&logo=anthropic&logoColor=d97757" />
-</p>
+- [Microsoft Certified: Azure AI Apps and Agents Developer Associate](https://drive.google.com/file/d/1ncmQ6e7Ilv-297ZoQ_rmNGYTSvmutOkh/view?usp=sharing)
+- [ServiceNow Certified Application Developer (CAD)](https://drive.google.com/file/d/1slfrzK0kHDpLaEVSypdBia4F__zTrUjP/view?usp=drive_link)
+- [ServiceNow Certified System Administrator (CSA)](https://drive.google.com/file/d/1iAvYW1Or4nRNlgbDlZ2gWJXmwFlUi5Ml/view?usp=drive_link)
+- [GitHub Foundations](https://learn.microsoft.com/en-us/users/gudapativallisrimani-5022/credentials/72c2009cdca7586d)
+- [MongoDB Associate Developer (Java)](https://drive.google.com/file/d/1ua-YCOkfvCJ1kYk-ef_X7URBadfKZMGt/view?usp=drive_link)
+- [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/GUDAPATIVALLISRIMANI-5022/AD94E1120EA64833?sharingId=D81D5D6150C1A2CF)
+- [DSA Mastery with Java (ExcelR)](https://drive.google.com/file/d/1Q4-gRJ0WBPR5ww81Rw30-UE9AAwBcCAm/view?usp=drive_link)
 
-</td>
-</tr>
-</table>
+## GitHub activity
 
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack | Links |
-|--------|-------------|------------|-------|
-| 🔬 **Acne Detection (Deep Learning)** | Multi-level acne severity detection using VGG architecture with REST backend | Python · FastAPI · React | [Live](https://acnepilot.onrender.com) · [Repo](https://github.com/VALLISRIMANI/Acne-Detection-ML) |
-| 💬 **VelaAI – GenAI Chat Platform** | AI-powered conversational chat platform with LLM integration | React · Node.js · LLM API | [Live](https://velaai.vercel.app) · [Repo](https://github.com/VALLISRIMANI/VelaAI) |
-| 📄 **AI Resume & Cover Letter Builder** | Generates tailored resumes and cover letters using LLMs with editable, downloadable output | React · Node.js · LLM API | [Live](https://ai-resume-and-coverletter-builder.onrender.com) · [Repo](https://github.com/VALLISRIMANI/AI-Resume-And-CoverLetter-Builder) |
-| 🛒 **ShopSphere – E-Commerce Platform** | Full-featured shopping platform with cart, filters, and state management | React · JavaScript · CSS | [Live](https://shop-sphere-ebon-alpha.vercel.app/) · [Repo](https://github.com/VALLISRIMANI/ShopSphere) |
-| 🏨 **Destination Stays – Hotel Booking System** | Hotel room booking app with dynamic room selection & profile management (Team Lead) | Python · Tkinter · CSV | [Repo](https://github.com/VALLISRIMANI/DestinationStays) |
-| 🎬 **Netflix Clone** | Responsive streaming UI with dynamic movie sections & interactive browsing | HTML · CSS · JavaScript | [Live](https://vallisrimani.github.io/HunarIntern/Task-3/) · [Repo](https://github.com/VALLISRIMANI/HunarIntern/tree/main/Task-3) |
-| 📚 **CurioMind – Course Registration Platform** | Web platform to browse and register for online courses | HTML · CSS · JavaScript | [Live](https://vallisrimani.github.io/HunarIntern/Task-2/) · [Repo](https://github.com/VALLISRIMANI/HunarIntern/tree/main/Task-2) |
-
----
-
-## 💼 Experience
-
-**🌐 Web Development Intern — HunarIntern** *(Jun 2025)*
-Built and deployed front-end projects (Netflix clone, course platform, BMI calculator) using HTML, CSS, and JavaScript with Git version control.
-
-**📱 Android Developer Intern — AICTE via Eduskills** *(Oct – Dec 2024)*
-Developed Android applications with focus on modern UI components and architecture.
-
-**☕ Java Full Stack Developer Intern — AICTE via Eduskills** *(Jul – Sep 2024)*
-Built REST APIs with Java & Spring Boot, React frontend, and MySQL/MongoDB backends. Used Maven, JUnit, and Postman for testing.
-
----
-
-## 🏅 Certifications
-
-| Certification | Issuer | Date |
-|---|---|---|
-| [ServiceNow Certified Application Developer (CAD)](https://drive.google.com/file/d/1slfrzK0kHDpLaEVSypdBia4F__zTrUjP/view?usp=drive_link) | ServiceNow | Aug 2026 |
-| [SAP Certified – Back-End Developer, ABAP Cloud](https://drive.google.com/file/d/1zV7hF8D2lkDt76i_R3sA8k3zDufRgwz9/view?usp=drive_link) | SAP | Jul 2026 |
-| [ServiceNow Certified System Administrator (CSA)](https://drive.google.com/file/d/1iAvYW1Or4nRNlgbDlZ2gWJXmwFlUi5Ml/view?usp=drive_link) | ServiceNow | Jul 2026 |
-| [GitHub Foundations](https://learn.microsoft.com/en-us/users/gudapativallisrimani-5022/credentials/72c2009cdca7586d) | Microsoft | Jun 2026 |
-| [Tata GenAI Powered Data Analytics](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_69e1bddf615bf88e8847dcf8_1776500172644_completion_certificate.pdf) | Forage | Apr 2026 |
-| [Quantum Fundamentals](https://lms-cdn.qubitech.io/media/certificates/1/15cffd77/aed6a06d_845f40eb.jpg) | Wiser | Feb 2026 |
-| [Salesforce Certified Agentforce Specialist](https://drive.google.com/file/d/1DhK3c5x9ROsVQCoHhQVm7UqU1o_3jGJp/view?usp=drive_link) | Salesforce | Dec 2025 |
-| [MongoDB Associate Developer – Java](https://drive.google.com/file/d/1ua-YCOkfvCJ1kYk-ef_X7URBadfKZMGt/view?usp=drive_link) | MongoDB | Jul 2025 |
-| [Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/GUDAPATIVALLISRIMANI-5022/AD94E1120EA64833?sharingId=D81D5D6150C1A2CF) | Microsoft | Jul 2025 |
-| [DSA Mastery with Java](https://drive.google.com/file/d/1Q4-gRJ0WBPR5ww81Rw30-UE9AAwBcCAm/view?usp=drive_link) | ExcelR | Jun 2025 |
-| [Privacy and Security in Online Social Media](https://drive.google.com/file/d/1ldLWcbSCCmay_U-LjvRsMxbxyPgDeb_U/view?usp=drive_link) | NPTEL | Jan – Apr 2025 |
-| [Introduction to IoT](https://drive.google.com/file/d/1lao0cYxVyVae4SN0lmWOsNxCj_iZqlMt/view?usp=drive_link) | NPTEL | Jan – Apr 2025 |
-| [Entrepreneurship](https://drive.google.com/file/d/1Ja8XDRj75kSw3wVE-9mOJMHTe3mf1S_o/view?usp=drive_link) | NPTEL | Jul – Oct 2025 |
-
----
-
-## 📊 GitHub Performance
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=VALLISRIMANI&hide_border=true&background=00000000&ring=3fc1d9&fire=3fc1d9&currStreakLabel=cdf3f7&sideNums=cdf3f7&sideLabels=cdf3f7&dates=1c8ba8&currStreakNum=eafcfd&stroke=0f6b8c" height="150"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VALLISRIMANI&hide_border=true&bg_color=00000000&color=cdf3f7&line=3fc1d9&point=eafcfd&area=true&area_color=0f6b8c" width="95%"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fc1d9,50:0f6b8c,100:03161a&height=120&section=footer&text=Open%20to%20Software%20Engineer%20Internship&fontSize=16&fontColor=eafcfd&fontAlignY=65" />
-
-</div>
+<img src="assets/stats.svg" width="100%" alt="GitHub contributions, streaks and repository count" />
