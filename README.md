@@ -6,7 +6,7 @@
 
 - B.Tech Computer Science student (2023–2027) at Sri Vasavi Engineering College with a **9.23 CGPA**, looking for a **Software Engineer internship**.
 - I build full-stack applications with **Java and Spring Boot** or the **MERN stack**, and add AI features using LLM APIs.
-- Currently a **QA intern at NIT Andhra Pradesh**, testing an LLM-based tutoring system with Playwright.
+- Completed a QA internship at NIT Andhra Pradesh, testing an LLM-based tutoring system with Playwright.
 
 ## Tech stack
 
